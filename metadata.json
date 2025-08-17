@@ -1,0 +1,8 @@
+{
+  "name": "Echo AI - Voice Memos",
+  "description": "An application to record voice memos, which are automatically transcribed, titled, and summarized using AI. Keep a detailed, organized, and searchable record of your thoughts, meetings, and ideas.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}

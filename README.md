@@ -1,11 +1,14 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# Echo AI - AI Voice Memos
 
-  <h1>Built with AI Studio</h2>
+This application allows you to record voice memos, which are then automatically transcribed, summarized, and titled using the Gemini AI.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Data Storage
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+All data, including your voice recordings and their metadata, is stored locally on your device using your browser's local storage. There is no cloud synchronization or backup. Clearing your browser's data will permanently delete all your app data.
 
-</div>
+## API Key
+
+To use the AI features (transcription, summary, etc.), you must provide your own Google Gemini API key. You can get a key from [Google AI Studio](https://aistudio.google.com/app/apikey).
+
+Your API key is stored in your browser's local storage and is only sent to the Google Gemini API. You can manage your key in the app's settings.
